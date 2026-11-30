@@ -1,5 +1,5 @@
 // Auto-generated from instances.vantage.sh data
-// Last updated: 2026-11-23
+// Last updated: 2026-11-30
 
 var instanceData = [
   {
@@ -340,6 +340,27 @@ var instanceData = [
       "us-east-1",
       "us-east-2",
       "us-west-2"
+    ],
+    "generation": "current",
+    "family": "GPU instance"
+  },
+  {
+    "name": "g7.metal",
+    "apiName": "g7.metal",
+    "gpu": "NVIDIA RTX PRO 4500 Blackwell",
+    "gpuCount": 8,
+    "gpuMemory": "32 GB GDDR7",
+    "vcpu": 192,
+    "memory": "768 GB",
+    "network": "700 Gigabit",
+    "storage": "3800 GB (2 × 1900 GB SSD)",
+    "pricing": {
+      "us-east-1": {
+        "onDemand": 28.51328
+      }
+    },
+    "availability": [
+      "us-east-1"
     ],
     "generation": "current",
     "family": "GPU instance"

@@ -1,5 +1,5 @@
 // Auto-generated from instances.vantage.sh data
-// Last updated: 2026-11-23
+// Last updated: 2026-11-30
 
 var instanceData = [
   {
@@ -131,6 +131,9 @@ var instanceData = [
       "us-gov-west-1": {
         "onDemand": 8.256
       },
+      "us-west-1": {
+        "onDemand": 8.6
+      },
       "us-west-2": {
         "onDemand": 6.88
       }
@@ -147,6 +150,7 @@ var instanceData = [
       "us-east-1",
       "us-east-2",
       "us-gov-west-1",
+      "us-west-1",
       "us-west-2"
     ],
     "generation": "current",

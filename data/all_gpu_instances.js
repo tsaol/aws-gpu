@@ -1,6 +1,6 @@
 // Auto-generated from instances.vantage.sh data
-// Last updated: 2026-11-23
-// Total GPU instances: 99
+// Last updated: 2026-11-30
+// Total GPU instances: 100
 
 const allGPUInstances = [
   {
@@ -5313,6 +5313,27 @@ const allGPUInstances = [
     "family": "GPU instance"
   },
   {
+    "name": "g7.metal",
+    "apiName": "g7.metal",
+    "gpu": "NVIDIA RTX PRO 4500 Blackwell",
+    "gpuCount": 8,
+    "gpuMemory": "32 GB GDDR7",
+    "vcpu": 192,
+    "memory": "768 GB",
+    "network": "700 Gigabit",
+    "storage": "3800 GB (2 × 1900 GB SSD)",
+    "pricing": {
+      "us-east-1": {
+        "onDemand": 28.51328
+      }
+    },
+    "availability": [
+      "us-east-1"
+    ],
+    "generation": "current",
+    "family": "GPU instance"
+  },
+  {
     "name": "g7e.12xlarge",
     "apiName": "g7e.12xlarge",
     "gpu": "NVIDIA RTX PRO 6000 Blackwell",
@@ -7570,6 +7591,9 @@ const allGPUInstances = [
       "us-gov-west-1": {
         "onDemand": 8.256
       },
+      "us-west-1": {
+        "onDemand": 8.6
+      },
       "us-west-2": {
         "onDemand": 6.88
       }
@@ -7586,6 +7610,7 @@ const allGPUInstances = [
       "us-east-1",
       "us-east-2",
       "us-gov-west-1",
+      "us-west-1",
       "us-west-2"
     ],
     "generation": "current",
