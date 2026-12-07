@@ -1,5 +1,5 @@
 // Auto-generated from instances.vantage.sh data
-// Last updated: 2026-11-30
+// Last updated: 2026-12-07
 
 var instanceData = [
   {

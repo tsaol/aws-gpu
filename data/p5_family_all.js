@@ -1,5 +1,5 @@
 // Auto-generated P5 Family data from instances.vantage.sh
-// Last updated: 2026-11-30
+// Last updated: 2026-12-07
 // Includes: p5, p5e, p5en
 
 var instanceData = [
@@ -128,6 +128,9 @@ var instanceData = [
       "us-east-1": {
         "onDemand": 6.88
       },
+      "us-east-1-atl-1": {
+        "onDemand": 6.88
+      },
       "us-east-2": {
         "onDemand": 6.88
       },
@@ -151,6 +154,7 @@ var instanceData = [
       "eu-west-2",
       "sa-east-1",
       "us-east-1",
+      "us-east-1-atl-1",
       "us-east-2",
       "us-gov-west-1",
       "us-west-1",
