@@ -1,5 +1,5 @@
 // Auto-generated from instances.vantage.sh data
-// Last updated: 2026-12-07
+// Last updated: 2026-12-14
 
 var instanceData = [
   {
@@ -24,6 +24,9 @@ var instanceData = [
       },
       "ap-southeast-3": {
         "onDemand": 87.34848
+      },
+      "ap-southeast-4": {
+        "onDemand": 82.2848
       },
       "ca-central-1": {
         "onDemand": 72.7904
@@ -61,6 +64,7 @@ var instanceData = [
       "ap-northeast-2",
       "ap-south-1",
       "ap-southeast-3",
+      "ap-southeast-4",
       "ca-central-1",
       "eu-north-1",
       "eu-south-2",

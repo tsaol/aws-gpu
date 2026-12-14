@@ -1,5 +1,5 @@
 // Auto-generated P5 Family data from instances.vantage.sh
-// Last updated: 2026-12-07
+// Last updated: 2026-12-14
 // Includes: p5, p5e, p5en
 
 var instanceData = [
@@ -176,11 +176,20 @@ var instanceData = [
     "network": "3200 Gbps EFAv2",
     "storage": "8 x 3.84 TB NVMe SSD",
     "pricing": {
+      "ap-south-1": {
+        "onDemand": 75.9552
+      },
       "ap-southeast-2": {
         "onDemand": 82.2848
       },
+      "ap-southeast-3": {
+        "onDemand": 87.34848
+      },
       "eu-west-2": {
         "onDemand": 82.2848
+      },
+      "us-east-1": {
+        "onDemand": 63.296
       },
       "us-east-2": {
         "onDemand": 63.296
@@ -190,8 +199,11 @@ var instanceData = [
       }
     },
     "availability": [
+      "ap-south-1",
       "ap-southeast-2",
+      "ap-southeast-3",
       "eu-west-2",
+      "us-east-1",
       "us-east-2",
       "us-west-2"
     ],
@@ -226,6 +238,9 @@ var instanceData = [
       },
       "ap-southeast-3": {
         "onDemand": 87.34848
+      },
+      "ap-southeast-4": {
+        "onDemand": 82.2848
       },
       "ca-central-1": {
         "onDemand": 72.7904
@@ -263,6 +278,7 @@ var instanceData = [
       "ap-northeast-2",
       "ap-south-1",
       "ap-southeast-3",
+      "ap-southeast-4",
       "ca-central-1",
       "eu-north-1",
       "eu-south-2",

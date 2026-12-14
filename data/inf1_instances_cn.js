@@ -1,5 +1,5 @@
 // Auto-generated from instances.vantage.sh China region data
-// Last updated: 2026-12-07
+// Last updated: 2026-12-14
 
 var instanceData = [
   {

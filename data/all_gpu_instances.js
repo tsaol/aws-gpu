@@ -1,5 +1,5 @@
 // Auto-generated from instances.vantage.sh data
-// Last updated: 2026-12-07
+// Last updated: 2026-12-14
 // Total GPU instances: 100
 
 const allGPUInstances = [
@@ -5353,6 +5353,9 @@ const allGPUInstances = [
       "ap-south-1": {
         "onDemand": 13.53377
       },
+      "ap-southeast-2": {
+        "onDemand": 14.65401
+      },
       "ap-southeast-3": {
         "onDemand": 15.77426
       },
@@ -5391,6 +5394,7 @@ const allGPUInstances = [
       "ap-northeast-1",
       "ap-northeast-2",
       "ap-south-1",
+      "ap-southeast-2",
       "ap-southeast-3",
       "ap-southeast-5",
       "ap-southeast-7",
@@ -5425,6 +5429,9 @@ const allGPUInstances = [
       },
       "ap-south-1": {
         "onDemand": 27.06754
+      },
+      "ap-southeast-2": {
+        "onDemand": 29.30802
       },
       "ap-southeast-3": {
         "onDemand": 31.54851
@@ -5464,6 +5471,7 @@ const allGPUInstances = [
       "ap-northeast-1",
       "ap-northeast-2",
       "ap-south-1",
+      "ap-southeast-2",
       "ap-southeast-3",
       "ap-southeast-5",
       "ap-southeast-7",
@@ -5498,6 +5506,9 @@ const allGPUInstances = [
       },
       "ap-south-1": {
         "onDemand": 5.49303
+      },
+      "ap-southeast-2": {
+        "onDemand": 5.94771
       },
       "ap-southeast-3": {
         "onDemand": 6.40239
@@ -5537,6 +5548,7 @@ const allGPUInstances = [
       "ap-northeast-1",
       "ap-northeast-2",
       "ap-south-1",
+      "ap-southeast-2",
       "ap-southeast-3",
       "ap-southeast-5",
       "ap-southeast-7",
@@ -5571,6 +5583,9 @@ const allGPUInstances = [
       },
       "ap-south-1": {
         "onDemand": 54.13507
+      },
+      "ap-southeast-2": {
+        "onDemand": 58.61605
       },
       "ap-southeast-3": {
         "onDemand": 63.09702
@@ -5610,6 +5625,7 @@ const allGPUInstances = [
       "ap-northeast-1",
       "ap-northeast-2",
       "ap-south-1",
+      "ap-southeast-2",
       "ap-southeast-3",
       "ap-southeast-5",
       "ap-southeast-7",
@@ -5644,6 +5660,9 @@ const allGPUInstances = [
       },
       "ap-south-1": {
         "onDemand": 6.53025
+      },
+      "ap-southeast-2": {
+        "onDemand": 7.07078
       },
       "ap-southeast-3": {
         "onDemand": 7.61132
@@ -5686,6 +5705,7 @@ const allGPUInstances = [
       "ap-northeast-1",
       "ap-northeast-2",
       "ap-south-1",
+      "ap-southeast-2",
       "ap-southeast-3",
       "ap-southeast-5",
       "ap-southeast-7",
@@ -5721,6 +5741,9 @@ const allGPUInstances = [
       },
       "ap-south-1": {
         "onDemand": 8.60469
+      },
+      "ap-southeast-2": {
+        "onDemand": 9.31693
       },
       "ap-southeast-3": {
         "onDemand": 10.02918
@@ -5763,6 +5786,7 @@ const allGPUInstances = [
       "ap-northeast-1",
       "ap-northeast-2",
       "ap-south-1",
+      "ap-southeast-2",
       "ap-southeast-3",
       "ap-southeast-5",
       "ap-southeast-7",
@@ -7631,11 +7655,20 @@ const allGPUInstances = [
     "network": "3200 Gbps EFAv2",
     "storage": "8 x 3.84 TB NVMe SSD",
     "pricing": {
+      "ap-south-1": {
+        "onDemand": 75.9552
+      },
       "ap-southeast-2": {
         "onDemand": 82.2848
       },
+      "ap-southeast-3": {
+        "onDemand": 87.34848
+      },
       "eu-west-2": {
         "onDemand": 82.2848
+      },
+      "us-east-1": {
+        "onDemand": 63.296
       },
       "us-east-2": {
         "onDemand": 63.296
@@ -7645,8 +7678,11 @@ const allGPUInstances = [
       }
     },
     "availability": [
+      "ap-south-1",
       "ap-southeast-2",
+      "ap-southeast-3",
       "eu-west-2",
+      "us-east-1",
       "us-east-2",
       "us-west-2"
     ],
@@ -7679,6 +7715,9 @@ const allGPUInstances = [
       },
       "ap-southeast-3": {
         "onDemand": 87.34848
+      },
+      "ap-southeast-4": {
+        "onDemand": 82.2848
       },
       "ca-central-1": {
         "onDemand": 72.7904
@@ -7716,6 +7755,7 @@ const allGPUInstances = [
       "ap-northeast-2",
       "ap-south-1",
       "ap-southeast-3",
+      "ap-southeast-4",
       "ca-central-1",
       "eu-north-1",
       "eu-south-2",

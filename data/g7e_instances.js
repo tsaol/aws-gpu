@@ -1,5 +1,5 @@
 // Auto-generated from instances.vantage.sh data
-// Last updated: 2026-12-07
+// Last updated: 2026-12-14
 
 var instanceData = [
   {
@@ -21,6 +21,9 @@ var instanceData = [
       },
       "ap-south-1": {
         "onDemand": 13.53377
+      },
+      "ap-southeast-2": {
+        "onDemand": 14.65401
       },
       "ap-southeast-3": {
         "onDemand": 15.77426
@@ -60,6 +63,7 @@ var instanceData = [
       "ap-northeast-1",
       "ap-northeast-2",
       "ap-south-1",
+      "ap-southeast-2",
       "ap-southeast-3",
       "ap-southeast-5",
       "ap-southeast-7",
@@ -94,6 +98,9 @@ var instanceData = [
       },
       "ap-south-1": {
         "onDemand": 27.06754
+      },
+      "ap-southeast-2": {
+        "onDemand": 29.30802
       },
       "ap-southeast-3": {
         "onDemand": 31.54851
@@ -133,6 +140,7 @@ var instanceData = [
       "ap-northeast-1",
       "ap-northeast-2",
       "ap-south-1",
+      "ap-southeast-2",
       "ap-southeast-3",
       "ap-southeast-5",
       "ap-southeast-7",
@@ -167,6 +175,9 @@ var instanceData = [
       },
       "ap-south-1": {
         "onDemand": 5.49303
+      },
+      "ap-southeast-2": {
+        "onDemand": 5.94771
       },
       "ap-southeast-3": {
         "onDemand": 6.40239
@@ -206,6 +217,7 @@ var instanceData = [
       "ap-northeast-1",
       "ap-northeast-2",
       "ap-south-1",
+      "ap-southeast-2",
       "ap-southeast-3",
       "ap-southeast-5",
       "ap-southeast-7",
@@ -240,6 +252,9 @@ var instanceData = [
       },
       "ap-south-1": {
         "onDemand": 54.13507
+      },
+      "ap-southeast-2": {
+        "onDemand": 58.61605
       },
       "ap-southeast-3": {
         "onDemand": 63.09702
@@ -279,6 +294,7 @@ var instanceData = [
       "ap-northeast-1",
       "ap-northeast-2",
       "ap-south-1",
+      "ap-southeast-2",
       "ap-southeast-3",
       "ap-southeast-5",
       "ap-southeast-7",
@@ -313,6 +329,9 @@ var instanceData = [
       },
       "ap-south-1": {
         "onDemand": 6.53025
+      },
+      "ap-southeast-2": {
+        "onDemand": 7.07078
       },
       "ap-southeast-3": {
         "onDemand": 7.61132
@@ -355,6 +374,7 @@ var instanceData = [
       "ap-northeast-1",
       "ap-northeast-2",
       "ap-south-1",
+      "ap-southeast-2",
       "ap-southeast-3",
       "ap-southeast-5",
       "ap-southeast-7",
@@ -390,6 +410,9 @@ var instanceData = [
       },
       "ap-south-1": {
         "onDemand": 8.60469
+      },
+      "ap-southeast-2": {
+        "onDemand": 9.31693
       },
       "ap-southeast-3": {
         "onDemand": 10.02918
@@ -432,6 +455,7 @@ var instanceData = [
       "ap-northeast-1",
       "ap-northeast-2",
       "ap-south-1",
+      "ap-southeast-2",
       "ap-southeast-3",
       "ap-southeast-5",
       "ap-southeast-7",
